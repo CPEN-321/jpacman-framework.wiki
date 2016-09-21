@@ -38,7 +38,7 @@ Now from Eclipse, run `org.jpacman.framework.ui.MainUI` as a Java Application in
 
 In the remainder, rather than changing the existing JPacman project, you are required to create them within a separate project, which depends on the JPacman project. This separate project should be built with maven too and committed/pushed to GitHub.
 
-1. **Get your own repository**: Use this [Github Classroom link](https://classroom.github.com/group-assignment-invitations/625f8e683a11f029e0bd2c161a60ed60) to create a new repository and team for this task. Only one person per team should use this link. After a team has been created, other team members should *join that team*.
+1. **Get your own repository**: Use this [Github Classroom link](https://classroom.github.com/group-assignment-invitations/cf8db283b9c9660d255661e4e18d6df6) to create a new repository and team for this task. Only one person per team should use this link. After a team has been created, other team members should *join that team*.
 3. Run `mvn compile` to make sure everything is working. (You can copy source code files from the main jpacman-framework repository as needed.)
 4. Import this project into Eclipse as a Maven Project.
 5. In Eclipse, open the `pom.xml` file and add your team members as `<developers>` to the pom. Make sure you add them correctly. The pom should remain valid at all times. An easy way to check this is to run mvn compile in your project folder from the terminal.
