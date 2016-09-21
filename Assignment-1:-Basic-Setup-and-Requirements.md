@@ -51,7 +51,13 @@ Now you are all set up to start working on your lab assignments.
 
 ## Sprint Planning
 
-We will adopt Scrum process model for the assignments. Make sure to read and understand how Scrum works (see Reading Material).
+We will adopt Scrum process model for the assignments. Make sure to read and understand how Scrum works.
+
+Related Reading:
+
+K. Schwaber and J. Sutherland. [The Definitive Guide to SCRUM](http://www.scrumguides.org/docs/scrumguide/v2016/2016-Scrum-Guide-US.pdf).
+M. James. [The SCRUM Reference Card](http://scrumreferencecard.com/scrum-reference-card/).
+
 
 ## Requirements and Issues
 
