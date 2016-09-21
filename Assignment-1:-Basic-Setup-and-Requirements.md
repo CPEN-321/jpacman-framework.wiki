@@ -1,5 +1,3 @@
-# Assignment 1: Preparation and RE
-
 ## Deliverables
 
 The TAs will check out your code from GitHub on the specified deadline. They will look at your commit activities and the required pushed changes. The TAs will mark your user stories, estimations, and planned milestones on GitHub on the specified deadline.
