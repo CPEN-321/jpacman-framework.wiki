@@ -32,4 +32,6 @@ For this and the remaining assignments: all your code should be placed in the fo
 
 *This is the structure dictated by Maven to have consistent structures across Java projects.*
 
+----
+
 Always commit and push your changes to GitHub! Remember to use branches and send pull-requests. Your UML model should be in PDF format and committed/pushed to the `docs` directory by the deadline.
