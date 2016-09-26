@@ -136,10 +136,10 @@ Proceed as follows:
 
 Some hints:
 * You’ll probably want an explicit `Move` class with appropriate subclasses for different types of moves.
-• You’ll probably need a stack of moves;
-• The `GameTest` class makes use of `docs/move-decision.xlsx` to decide what to test. You could create a similar decision table for `undo` functionality.
-• Upon `undo`, make sure to stop the `PacmanInteraction` machine using the `MainUI.eventHandler()` method to pause the game.
-• Use `Game.NotifyViewers()` to update observers of changed state(s). Implement the undo feature in the TDD style outlined above.
+* You’ll probably need a stack of moves;
+* The `GameTest` class makes use of `docs/move-decision.xlsx` to decide what to test. You could create a similar decision table for `undo` functionality.
+* Upon `undo`, make sure to stop the `PacmanInteraction` machine using the `MainUI.eventHandler()` method to pause the game.
+* Use `Game.NotifyViewers()` to update observers of changed state(s). Implement the undo feature in the TDD style outlined above.
 
 ## Submission and Demo
 
